@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COVID Check</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>COVID Check</h1>
+      <p class="subtitle">Fill in what you know. Leave optional fields empty if you are not sure.</p>
+
+      <div class="grid2">
+        <div class="field">
+          <label>Age</label>
+          <input id="age" type="number" min="0" max="120" placeholder="e.g., 27"/>
+          <div class="fieldError" id="ageError"></div>
+        </div>
+        <div class="field">
+          <label>Gender</label>
+          <select id="gender">
+            <option value="" selected>Select</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+          <div class="fieldError" id="genderError"></div>
+        </div>
+      </div>
+
+      <div class="formError" id="formError"></div>
+
+      <div class="section">
+        <h2>Vitals (optional)</h2>
+
+        <div class="toggleRow">
+          <label class="toggle">
+            <input id="hasHighTemp" type="checkbox"/>
+            <span>High temperature</span>
+          </label>
+          <input id="temperature" class="ghost" type="number" step="0.1" placeholder="Temperature (°C)" disabled />
+        </div>
+
+        <div class="toggleRow">
+          <label class="toggle">
+            <input id="hasHighBP" type="checkbox"/>
+            <span>High blood pressure</span>
+          </label>
+          <div class="bpRow">
+            <input id="systolic" class="ghost" type="number" placeholder="Systolic" disabled />
+            <input id="diastolic" class="ghost" type="number" placeholder="Diastolic" disabled />
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Oxygen saturation (SpO₂ %) <span class="hint">(optional)</span></label>
+          <input id="spo2" type="number" min="0" max="100" step="0.1" placeholder="e.g., 98"/>
+          <div class="tiny">If you leave it empty, it will be treated as “Not available” (not 0).</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Symptoms</h2>
+        <div id="symptomGrid" class="symptomGrid"></div>
+      </div>
+
+      <div class="section">
+        <h2>Timing (required)</h2>
+
+        <div class="field">
+          <label>When did your symptoms start? <span class="req">*</span></label>
+          <select id="symptomOnset"></select>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label>Recent travel?</label>
+            <select id="recentTravel">
+              <option value="no" selected>No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+          <div class="field hidden" id="travelWhenWrap">
+            <label>Travel was…</label>
+            <select id="travelWhen"></select>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label>Contact with a confirmed case?</label>
+            <select id="contactConfirmed">
+              <option value="no" selected>No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+          <div class="field hidden" id="contactWhenWrap">
+            <label>Contact was…</label>
+            <select id="contactWhen"></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <div class="btnRow">
+          <button id="submitBtn" class="primary">Check</button>
+          <span id="submitWarn" class="warnIcon hidden" aria-hidden="true">!</span>
+        </div>
+        <button id="backBtn" class="secondary">Back</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

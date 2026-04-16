@@ -1,0 +1,1202 @@
+[
+  {
+    "label": "Itching",
+    "value": "itching"
+  },
+  {
+    "label": "Skin Rash",
+    "value": "skin_rash"
+  },
+  {
+    "label": "Nodal Skin Eruptions",
+    "value": "nodal_skin_eruptions"
+  },
+  {
+    "label": "Continuous Sneezing",
+    "value": "continuous_sneezing"
+  },
+  {
+    "label": "Shivering",
+    "value": "shivering"
+  },
+  {
+    "label": "Chills",
+    "value": "chills"
+  },
+  {
+    "label": "Joint Pain",
+    "value": "joint_pain"
+  },
+  {
+    "label": "Stomach Pain",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Acidity",
+    "value": "acidity"
+  },
+  {
+    "label": "Ulcers On Tongue",
+    "value": "ulcers_on_tongue"
+  },
+  {
+    "label": "Muscle Wasting",
+    "value": "muscle_wasting"
+  },
+  {
+    "label": "Vomiting",
+    "value": "vomiting"
+  },
+  {
+    "label": "Burning Micturition",
+    "value": "burning_micturition"
+  },
+  {
+    "label": "Spotting  Urination",
+    "value": "spotting_ urination"
+  },
+  {
+    "label": "Fatigue",
+    "value": "fatigue"
+  },
+  {
+    "label": "Weight Gain",
+    "value": "weight_gain"
+  },
+  {
+    "label": "Anxiety",
+    "value": "anxiety"
+  },
+  {
+    "label": "Cold Hands And Feets",
+    "value": "cold_hands_and_feets"
+  },
+  {
+    "label": "Mood Swings",
+    "value": "mood_swings"
+  },
+  {
+    "label": "Weight Loss",
+    "value": "weight_loss"
+  },
+  {
+    "label": "Restlessness",
+    "value": "restlessness"
+  },
+  {
+    "label": "Lethargy",
+    "value": "lethargy"
+  },
+  {
+    "label": "Patches In Throat",
+    "value": "patches_in_throat"
+  },
+  {
+    "label": "Irregular Sugar Level",
+    "value": "irregular_sugar_level"
+  },
+  {
+    "label": "Cough",
+    "value": "cough"
+  },
+  {
+    "label": "High Fever",
+    "value": "high_fever"
+  },
+  {
+    "label": "Sunken Eyes",
+    "value": "sunken_eyes"
+  },
+  {
+    "label": "Breathlessness",
+    "value": "breathlessness"
+  },
+  {
+    "label": "Sweating",
+    "value": "sweating"
+  },
+  {
+    "label": "Dehydration",
+    "value": "dehydration"
+  },
+  {
+    "label": "Indigestion",
+    "value": "indigestion"
+  },
+  {
+    "label": "Headache",
+    "value": "headache"
+  },
+  {
+    "label": "Yellowish Skin",
+    "value": "yellowish_skin"
+  },
+  {
+    "label": "Dark Urine",
+    "value": "dark_urine"
+  },
+  {
+    "label": "Nausea",
+    "value": "nausea"
+  },
+  {
+    "label": "Loss Of Appetite",
+    "value": "loss_of_appetite"
+  },
+  {
+    "label": "Pain Behind The Eyes",
+    "value": "pain_behind_the_eyes"
+  },
+  {
+    "label": "Back Pain",
+    "value": "back_pain"
+  },
+  {
+    "label": "Constipation",
+    "value": "constipation"
+  },
+  {
+    "label": "Abdominal Pain",
+    "value": "abdominal_pain"
+  },
+  {
+    "label": "Diarrhoea",
+    "value": "diarrhoea"
+  },
+  {
+    "label": "Mild Fever",
+    "value": "mild_fever"
+  },
+  {
+    "label": "Yellow Urine",
+    "value": "yellow_urine"
+  },
+  {
+    "label": "Yellowing Of Eyes",
+    "value": "yellowing_of_eyes"
+  },
+  {
+    "label": "Acute Liver Failure",
+    "value": "acute_liver_failure"
+  },
+  {
+    "label": "Fluid Overload",
+    "value": "fluid_overload"
+  },
+  {
+    "label": "Swelling Of Stomach",
+    "value": "swelling_of_stomach"
+  },
+  {
+    "label": "Swelled Lymph Nodes",
+    "value": "swelled_lymph_nodes"
+  },
+  {
+    "label": "Malaise",
+    "value": "malaise"
+  },
+  {
+    "label": "Blurred And Distorted Vision",
+    "value": "blurred_and_distorted_vision"
+  },
+  {
+    "label": "Phlegm",
+    "value": "phlegm"
+  },
+  {
+    "label": "Throat Irritation",
+    "value": "throat_irritation"
+  },
+  {
+    "label": "Redness Of Eyes",
+    "value": "redness_of_eyes"
+  },
+  {
+    "label": "Sinus Pressure",
+    "value": "sinus_pressure"
+  },
+  {
+    "label": "Runny Nose",
+    "value": "runny_nose"
+  },
+  {
+    "label": "Congestion",
+    "value": "congestion"
+  },
+  {
+    "label": "Chest Pain",
+    "value": "chest_pain"
+  },
+  {
+    "label": "Weakness In Limbs",
+    "value": "weakness_in_limbs"
+  },
+  {
+    "label": "Fast Heart Rate",
+    "value": "fast_heart_rate"
+  },
+  {
+    "label": "Pain During Bowel Movements",
+    "value": "pain_during_bowel_movements"
+  },
+  {
+    "label": "Pain In Anal Region",
+    "value": "pain_in_anal_region"
+  },
+  {
+    "label": "Bloody Stool",
+    "value": "bloody_stool"
+  },
+  {
+    "label": "Irritation In Anus",
+    "value": "irritation_in_anus"
+  },
+  {
+    "label": "Neck Pain",
+    "value": "neck_pain"
+  },
+  {
+    "label": "Dizziness",
+    "value": "dizziness"
+  },
+  {
+    "label": "Cramps",
+    "value": "cramps"
+  },
+  {
+    "label": "Bruising",
+    "value": "bruising"
+  },
+  {
+    "label": "Obesity",
+    "value": "obesity"
+  },
+  {
+    "label": "Swollen Legs",
+    "value": "swollen_legs"
+  },
+  {
+    "label": "Swollen Blood Vessels",
+    "value": "swollen_blood_vessels"
+  },
+  {
+    "label": "Puffy Face And Eyes",
+    "value": "puffy_face_and_eyes"
+  },
+  {
+    "label": "Enlarged Thyroid",
+    "value": "enlarged_thyroid"
+  },
+  {
+    "label": "Brittle Nails",
+    "value": "brittle_nails"
+  },
+  {
+    "label": "Swollen Extremeties",
+    "value": "swollen_extremeties"
+  },
+  {
+    "label": "Excessive Hunger",
+    "value": "excessive_hunger"
+  },
+  {
+    "label": "Extra Marital Contacts",
+    "value": "extra_marital_contacts"
+  },
+  {
+    "label": "Drying And Tingling Lips",
+    "value": "drying_and_tingling_lips"
+  },
+  {
+    "label": "Slurred Speech",
+    "value": "slurred_speech"
+  },
+  {
+    "label": "Knee Pain",
+    "value": "knee_pain"
+  },
+  {
+    "label": "Hip Joint Pain",
+    "value": "hip_joint_pain"
+  },
+  {
+    "label": "Muscle Weakness",
+    "value": "muscle_weakness"
+  },
+  {
+    "label": "Stiff Neck",
+    "value": "stiff_neck"
+  },
+  {
+    "label": "Swelling Joints",
+    "value": "swelling_joints"
+  },
+  {
+    "label": "Movement Stiffness",
+    "value": "movement_stiffness"
+  },
+  {
+    "label": "Spinning Movements",
+    "value": "spinning_movements"
+  },
+  {
+    "label": "Loss Of Balance",
+    "value": "loss_of_balance"
+  },
+  {
+    "label": "Unsteadiness",
+    "value": "unsteadiness"
+  },
+  {
+    "label": "Weakness Of One Body Side",
+    "value": "weakness_of_one_body_side"
+  },
+  {
+    "label": "Loss Of Smell",
+    "value": "loss_of_smell"
+  },
+  {
+    "label": "Bladder Discomfort",
+    "value": "bladder_discomfort"
+  },
+  {
+    "label": "Foul Smell Of Urine",
+    "value": "foul_smell_of urine"
+  },
+  {
+    "label": "Continuous Feel Of Urine",
+    "value": "continuous_feel_of_urine"
+  },
+  {
+    "label": "Passage Of Gases",
+    "value": "passage_of_gases"
+  },
+  {
+    "label": "Internal Itching",
+    "value": "internal_itching"
+  },
+  {
+    "label": "Toxic Look (Typhos)",
+    "value": "toxic_look_(typhos)"
+  },
+  {
+    "label": "Depression",
+    "value": "depression"
+  },
+  {
+    "label": "Irritability",
+    "value": "irritability"
+  },
+  {
+    "label": "Muscle Pain",
+    "value": "muscle_pain"
+  },
+  {
+    "label": "Altered Sensorium",
+    "value": "altered_sensorium"
+  },
+  {
+    "label": "Red Spots Over Body",
+    "value": "red_spots_over_body"
+  },
+  {
+    "label": "Belly Pain",
+    "value": "belly_pain"
+  },
+  {
+    "label": "Abnormal Menstruation",
+    "value": "abnormal_menstruation"
+  },
+  {
+    "label": "Dischromic  Patches",
+    "value": "dischromic _patches"
+  },
+  {
+    "label": "Watering From Eyes",
+    "value": "watering_from_eyes"
+  },
+  {
+    "label": "Increased Appetite",
+    "value": "increased_appetite"
+  },
+  {
+    "label": "Polyuria",
+    "value": "polyuria"
+  },
+  {
+    "label": "Family History",
+    "value": "family_history"
+  },
+  {
+    "label": "Mucoid Sputum",
+    "value": "mucoid_sputum"
+  },
+  {
+    "label": "Rusty Sputum",
+    "value": "rusty_sputum"
+  },
+  {
+    "label": "Lack Of Concentration",
+    "value": "lack_of_concentration"
+  },
+  {
+    "label": "Visual Disturbances",
+    "value": "visual_disturbances"
+  },
+  {
+    "label": "Receiving Blood Transfusion",
+    "value": "receiving_blood_transfusion"
+  },
+  {
+    "label": "Receiving Unsterile Injections",
+    "value": "receiving_unsterile_injections"
+  },
+  {
+    "label": "Coma",
+    "value": "coma"
+  },
+  {
+    "label": "Stomach Bleeding",
+    "value": "stomach_bleeding"
+  },
+  {
+    "label": "Distention Of Abdomen",
+    "value": "distention_of_abdomen"
+  },
+  {
+    "label": "History Of Alcohol Consumption",
+    "value": "history_of_alcohol_consumption"
+  },
+  {
+    "label": "Fluid Overload.1",
+    "value": "fluid_overload.1"
+  },
+  {
+    "label": "Blood In Sputum",
+    "value": "blood_in_sputum"
+  },
+  {
+    "label": "Prominent Veins On Calf",
+    "value": "prominent_veins_on_calf"
+  },
+  {
+    "label": "Palpitations",
+    "value": "palpitations"
+  },
+  {
+    "label": "Painful Walking",
+    "value": "painful_walking"
+  },
+  {
+    "label": "Pus Filled Pimples",
+    "value": "pus_filled_pimples"
+  },
+  {
+    "label": "Blackheads",
+    "value": "blackheads"
+  },
+  {
+    "label": "Scurring",
+    "value": "scurring"
+  },
+  {
+    "label": "Skin Peeling",
+    "value": "skin_peeling"
+  },
+  {
+    "label": "Silver Like Dusting",
+    "value": "silver_like_dusting"
+  },
+  {
+    "label": "Small Dents In Nails",
+    "value": "small_dents_in_nails"
+  },
+  {
+    "label": "Inflammatory Nails",
+    "value": "inflammatory_nails"
+  },
+  {
+    "label": "Blister",
+    "value": "blister"
+  },
+  {
+    "label": "Red Sore Around Nose",
+    "value": "red_sore_around_nose"
+  },
+  {
+    "label": "Yellow Crust Ooze",
+    "value": "yellow_crust_ooze"
+  },
+  {
+    "label": "Coughing",
+    "value": "cough"
+  },
+  {
+    "label": "Stuffy Nose",
+    "value": "runny_nose"
+  },
+  {
+    "label": "Nasal Congestion",
+    "value": "runny_nose"
+  },
+  {
+    "label": "Body Pain",
+    "value": "muscle_pain"
+  },
+  {
+    "label": "Muscle Ache",
+    "value": "muscle_pain"
+  },
+  {
+    "label": "Chest Tightness",
+    "value": "chest_pain"
+  },
+  {
+    "label": "Chest Pressure",
+    "value": "chest_pain"
+  },
+  {
+    "label": "Trouble Breathing",
+    "value": "breathlessness"
+  },
+  {
+    "label": "Hard To Breathe",
+    "value": "breathlessness"
+  },
+  {
+    "label": "No Appetite",
+    "value": "loss_of_appetite"
+  },
+  {
+    "label": "Feeling Weak",
+    "value": "weakness_in_limbs"
+  },
+  {
+    "label": "Swollen Lymph Nodes",
+    "value": "swelled_lymph_nodes"
+  },
+  {
+    "label": "Stomach Upset",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Belly Pain",
+    "value": "abdominal_pain"
+  },
+  {
+    "label": "Loose Stool",
+    "value": "diarrhoea"
+  },
+  {
+    "label": "Watery Stool",
+    "value": "diarrhoea"
+  },
+  {
+    "label": "Throwing Up",
+    "value": "vomiting"
+  },
+  {
+    "label": "Feeling Sick",
+    "value": "nausea"
+  },
+  {
+    "label": "Skin Itching",
+    "value": "itching"
+  },
+  {
+    "label": "Rash",
+    "value": "skin_rash"
+  },
+  {
+    "label": "Sore Eyes",
+    "value": "redness_of_eyes"
+  },
+  {
+    "label": "Blurry Vision",
+    "value": "blurred_and_distorted_vision"
+  },
+  {
+    "label": "Lightheaded",
+    "value": "dizziness"
+  },
+  {
+    "label": "Head Pain",
+    "value": "headache"
+  },
+  {
+    "label": "Severe Headache",
+    "value": "headache"
+  },
+  {
+    "label": "Sore Throat",
+    "value": "throat_irritation"
+  },
+  {
+    "label": "Throat Pain",
+    "value": "throat_irritation"
+  },
+  {
+    "label": "Joint Ache",
+    "value": "joint_pain"
+  },
+  {
+    "label": "Shaking Chills",
+    "value": "chills"
+  },
+  {
+    "label": "Fast Heartbeat",
+    "value": "palpitations"
+  },
+  {
+    "label": "Heart Racing",
+    "value": "palpitations"
+  },
+  {
+    "label": "Mood Changes",
+    "value": "mood_swings"
+  },
+  {
+    "label": "Pain When Urinating",
+    "value": "burning_micturition"
+  },
+  {
+    "label": "Frequent Urination",
+    "value": "continuous_feel_of_urine"
+  },
+  {
+    "label": "Dry Mouth",
+    "value": "drying_and_tingling_lips"
+  },
+  {
+    "label": "Dry Lips",
+    "value": "drying_and_tingling_lips"
+  },
+  {
+    "label": "Yellow Skin",
+    "value": "yellowish_skin"
+  },
+  {
+    "label": "Yellow Eyes",
+    "value": "yellowing_of_eyes"
+  },
+  {
+    "label": "Bloated",
+    "value": "abdominal_pain"
+  },
+  {
+    "label": "Fainting",
+    "value": "dizziness"
+  },
+  {
+    "label": "Night Sweats",
+    "value": "sweating"
+  },
+  {
+    "label": "Sweating A Lot",
+    "value": "sweating"
+  },
+  {
+    "label": "Chest Congestion",
+    "value": "congestion"
+  },
+  {
+    "label": "Blocked Nose",
+    "value": "congestion"
+  },
+  {
+    "label": "Hearing Problems",
+    "value": "lack_of_concentration"
+  },
+  {
+    "label": "Confusion",
+    "value": "altered_sensorium"
+  },
+  {
+    "label": "Sleep Problems",
+    "value": "coma"
+  },
+  {
+    "label": "Stomach Ache",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Back Ache",
+    "value": "back_pain"
+  },
+  {
+    "label": "Abdominal Ache",
+    "value": "abdominal_pain"
+  },
+  {
+    "label": "Chest Ache",
+    "value": "chest_pain"
+  },
+  {
+    "label": "Neck Ache",
+    "value": "neck_pain"
+  },
+  {
+    "label": "Knee Ache",
+    "value": "knee_pain"
+  },
+  {
+    "label": "Hip Joint Ache",
+    "value": "hip_joint_pain"
+  },
+  {
+    "label": "Belly Ache",
+    "value": "belly_pain"
+  },
+  {
+    "label": "Stomach Cramps",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Stomachache",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Cold Sweats",
+    "value": "sweating"
+  },
+  {
+    "label": "Dry Cough",
+    "value": "cough"
+  },
+  {
+    "label": "Wet Cough",
+    "value": "cough"
+  },
+  {
+    "label": "Sore Muscles",
+    "value": "muscle_pain"
+  },
+  {
+    "label": "Body Aches",
+    "value": "muscle_pain"
+  },
+  {
+    "label": "Chest Discomfort",
+    "value": "chest_pain"
+  },
+  {
+    "label": "Breathing Difficulty",
+    "value": "breathlessness"
+  },
+  {
+    "label": "Short Of Breath",
+    "value": "breathlessness"
+  },
+  {
+    "label": "Tiredness",
+    "value": "fatigue"
+  },
+  {
+    "label": "Extreme Tiredness",
+    "value": "fatigue"
+  },
+  {
+    "label": "Diarrhea",
+    "value": "diarrhoea"
+  },
+  {
+    "label": "Persistent Itching",
+    "value": "itching"
+  },
+  {
+    "label": "Itching (mild)",
+    "value": "itching"
+  },
+  {
+    "label": "Itching (severe)",
+    "value": "itching"
+  },
+  {
+    "label": "Itching symptoms",
+    "value": "itching"
+  },
+  {
+    "label": "Persistent Skin Rash",
+    "value": "skin_rash"
+  },
+  {
+    "label": "Skin Rash (mild)",
+    "value": "skin_rash"
+  },
+  {
+    "label": "Skin Rash (severe)",
+    "value": "skin_rash"
+  },
+  {
+    "label": "Skin Rash symptoms",
+    "value": "skin_rash"
+  },
+  {
+    "label": "Persistent Nodal Skin Eruptions",
+    "value": "nodal_skin_eruptions"
+  },
+  {
+    "label": "Nodal Skin Eruptions (mild)",
+    "value": "nodal_skin_eruptions"
+  },
+  {
+    "label": "Nodal Skin Eruptions (severe)",
+    "value": "nodal_skin_eruptions"
+  },
+  {
+    "label": "Nodal Skin Eruptions symptoms",
+    "value": "nodal_skin_eruptions"
+  },
+  {
+    "label": "Persistent Continuous Sneezing",
+    "value": "continuous_sneezing"
+  },
+  {
+    "label": "Continuous Sneezing (mild)",
+    "value": "continuous_sneezing"
+  },
+  {
+    "label": "Continuous Sneezing (severe)",
+    "value": "continuous_sneezing"
+  },
+  {
+    "label": "Continuous Sneezing symptoms",
+    "value": "continuous_sneezing"
+  },
+  {
+    "label": "Persistent Shivering",
+    "value": "shivering"
+  },
+  {
+    "label": "Shivering (mild)",
+    "value": "shivering"
+  },
+  {
+    "label": "Shivering (severe)",
+    "value": "shivering"
+  },
+  {
+    "label": "Shivering symptoms",
+    "value": "shivering"
+  },
+  {
+    "label": "Persistent Chills",
+    "value": "chills"
+  },
+  {
+    "label": "Chills (mild)",
+    "value": "chills"
+  },
+  {
+    "label": "Chills (severe)",
+    "value": "chills"
+  },
+  {
+    "label": "Chills symptoms",
+    "value": "chills"
+  },
+  {
+    "label": "Persistent Joint Pain",
+    "value": "joint_pain"
+  },
+  {
+    "label": "Joint Pain (mild)",
+    "value": "joint_pain"
+  },
+  {
+    "label": "Joint Pain (severe)",
+    "value": "joint_pain"
+  },
+  {
+    "label": "Joint Pain symptoms",
+    "value": "joint_pain"
+  },
+  {
+    "label": "Persistent Stomach Pain",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Stomach Pain (mild)",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Stomach Pain (severe)",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Stomach Pain symptoms",
+    "value": "stomach_pain"
+  },
+  {
+    "label": "Persistent Acidity",
+    "value": "acidity"
+  },
+  {
+    "label": "Acidity (mild)",
+    "value": "acidity"
+  },
+  {
+    "label": "Acidity (severe)",
+    "value": "acidity"
+  },
+  {
+    "label": "Acidity symptoms",
+    "value": "acidity"
+  },
+  {
+    "label": "Persistent Ulcers On Tongue",
+    "value": "ulcers_on_tongue"
+  },
+  {
+    "label": "Ulcers On Tongue (mild)",
+    "value": "ulcers_on_tongue"
+  },
+  {
+    "label": "Ulcers On Tongue (severe)",
+    "value": "ulcers_on_tongue"
+  },
+  {
+    "label": "Ulcers On Tongue symptoms",
+    "value": "ulcers_on_tongue"
+  },
+  {
+    "label": "Persistent Muscle Wasting",
+    "value": "muscle_wasting"
+  },
+  {
+    "label": "Muscle Wasting (mild)",
+    "value": "muscle_wasting"
+  },
+  {
+    "label": "Muscle Wasting (severe)",
+    "value": "muscle_wasting"
+  },
+  {
+    "label": "Muscle Wasting symptoms",
+    "value": "muscle_wasting"
+  },
+  {
+    "label": "Persistent Vomiting",
+    "value": "vomiting"
+  },
+  {
+    "label": "Vomiting (mild)",
+    "value": "vomiting"
+  },
+  {
+    "label": "Vomiting (severe)",
+    "value": "vomiting"
+  },
+  {
+    "label": "Vomiting symptoms",
+    "value": "vomiting"
+  },
+  {
+    "label": "Persistent Burning Micturition",
+    "value": "burning_micturition"
+  },
+  {
+    "label": "Burning Micturition (mild)",
+    "value": "burning_micturition"
+  },
+  {
+    "label": "Burning Micturition (severe)",
+    "value": "burning_micturition"
+  },
+  {
+    "label": "Burning Micturition symptoms",
+    "value": "burning_micturition"
+  },
+  {
+    "label": "Persistent Spotting  Urination",
+    "value": "spotting_ urination"
+  },
+  {
+    "label": "Spotting  Urination (mild)",
+    "value": "spotting_ urination"
+  },
+  {
+    "label": "Spotting  Urination (severe)",
+    "value": "spotting_ urination"
+  },
+  {
+    "label": "Spotting  Urination symptoms",
+    "value": "spotting_ urination"
+  },
+  {
+    "label": "Persistent Fatigue",
+    "value": "fatigue"
+  },
+  {
+    "label": "Fatigue (mild)",
+    "value": "fatigue"
+  },
+  {
+    "label": "Fatigue (severe)",
+    "value": "fatigue"
+  },
+  {
+    "label": "Fatigue symptoms",
+    "value": "fatigue"
+  },
+  {
+    "label": "Persistent Weight Gain",
+    "value": "weight_gain"
+  },
+  {
+    "label": "Weight Gain (mild)",
+    "value": "weight_gain"
+  },
+  {
+    "label": "Weight Gain (severe)",
+    "value": "weight_gain"
+  },
+  {
+    "label": "Weight Gain symptoms",
+    "value": "weight_gain"
+  },
+  {
+    "label": "Persistent Anxiety",
+    "value": "anxiety"
+  },
+  {
+    "label": "Anxiety (mild)",
+    "value": "anxiety"
+  },
+  {
+    "label": "Anxiety (severe)",
+    "value": "anxiety"
+  },
+  {
+    "label": "Anxiety symptoms",
+    "value": "anxiety"
+  },
+  {
+    "label": "Persistent Cold Hands And Feets",
+    "value": "cold_hands_and_feets"
+  },
+  {
+    "label": "Cold Hands And Feets (mild)",
+    "value": "cold_hands_and_feets"
+  },
+  {
+    "label": "Cold Hands And Feets (severe)",
+    "value": "cold_hands_and_feets"
+  },
+  {
+    "label": "Cold Hands And Feets symptoms",
+    "value": "cold_hands_and_feets"
+  },
+  {
+    "label": "Persistent Mood Swings",
+    "value": "mood_swings"
+  },
+  {
+    "label": "Mood Swings (mild)",
+    "value": "mood_swings"
+  },
+  {
+    "label": "Mood Swings (severe)",
+    "value": "mood_swings"
+  },
+  {
+    "label": "Mood Swings symptoms",
+    "value": "mood_swings"
+  },
+  {
+    "label": "Persistent Weight Loss",
+    "value": "weight_loss"
+  },
+  {
+    "label": "Weight Loss (mild)",
+    "value": "weight_loss"
+  },
+  {
+    "label": "Weight Loss (severe)",
+    "value": "weight_loss"
+  },
+  {
+    "label": "Weight Loss symptoms",
+    "value": "weight_loss"
+  },
+  {
+    "label": "Persistent Restlessness",
+    "value": "restlessness"
+  },
+  {
+    "label": "Restlessness (mild)",
+    "value": "restlessness"
+  },
+  {
+    "label": "Restlessness (severe)",
+    "value": "restlessness"
+  },
+  {
+    "label": "Restlessness symptoms",
+    "value": "restlessness"
+  },
+  {
+    "label": "Persistent Lethargy",
+    "value": "lethargy"
+  },
+  {
+    "label": "Lethargy (mild)",
+    "value": "lethargy"
+  },
+  {
+    "label": "Lethargy (severe)",
+    "value": "lethargy"
+  },
+  {
+    "label": "Lethargy symptoms",
+    "value": "lethargy"
+  },
+  {
+    "label": "Persistent Patches In Throat",
+    "value": "patches_in_throat"
+  },
+  {
+    "label": "Patches In Throat (mild)",
+    "value": "patches_in_throat"
+  },
+  {
+    "label": "Patches In Throat (severe)",
+    "value": "patches_in_throat"
+  },
+  {
+    "label": "Patches In Throat symptoms",
+    "value": "patches_in_throat"
+  },
+  {
+    "label": "Persistent Irregular Sugar Level",
+    "value": "irregular_sugar_level"
+  },
+  {
+    "label": "Irregular Sugar Level (mild)",
+    "value": "irregular_sugar_level"
+  },
+  {
+    "label": "Irregular Sugar Level (severe)",
+    "value": "irregular_sugar_level"
+  },
+  {
+    "label": "Irregular Sugar Level symptoms",
+    "value": "irregular_sugar_level"
+  },
+  {
+    "label": "Persistent Cough",
+    "value": "cough"
+  },
+  {
+    "label": "Cough (mild)",
+    "value": "cough"
+  },
+  {
+    "label": "Cough (severe)",
+    "value": "cough"
+  },
+  {
+    "label": "Cough symptoms",
+    "value": "cough"
+  }
+]

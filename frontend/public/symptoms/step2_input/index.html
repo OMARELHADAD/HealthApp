@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Disease Prediction - Symptoms</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Select Symptoms</h1>
+<div class="subtitle">Search and select up to 300 symptom options.</div>
+
+<div class="topRow">
+  <div class="searchRow">
+    <input id="symptomSearch" type="text" placeholder="Search symptoms..." />
+    <span id="selectedCount" class="countPill">0 selected</span>
+  </div>
+</div>
+
+    <div id="formError" class="inlineError hidden"></div>
+
+    <div id="symptomList" class="symptomGrid"></div>
+
+    <div class="actions">
+      <button id="predictBtn" class="primary">Predict</button>
+      <button id="backBtn" class="secondary">Back</button>
+    </div>
+  </div>
+</body>
+</html>

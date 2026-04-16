@@ -1,0 +1,36 @@
+{
+  "ahmed@gmail.com": [
+    {
+      "id": "IuLSPHFN",
+      "date": "2025-12-17T23:58:43.139496",
+      "predicted_class": "COVID",
+      "confidence": 0.6659706234931946
+    }
+  ],
+  "omar@gmail.com": [
+    {
+      "id": "g1LXCPDj",
+      "date": "2025-12-18T05:18:49.797949",
+      "predicted_class": "Viral Pneumonia",
+      "confidence": 0.2920028865337372
+    },
+    {
+      "id": "ZPm-b1le",
+      "date": "2025-12-18T05:19:40.087024",
+      "predicted_class": "COVID",
+      "confidence": 0.45741644501686096
+    },
+    {
+      "id": "Sy2OyQqj",
+      "date": "2025-12-18T06:01:22.635855",
+      "predicted_class": "Normal",
+      "confidence": 0.9316219091415405
+    },
+    {
+      "id": "bXm54XVL",
+      "date": "2025-12-18T06:03:38.711134",
+      "predicted_class": "Normal",
+      "confidence": 0.9538123607635498
+    }
+  ]
+}

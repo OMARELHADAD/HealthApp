@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Disease Prediction System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h2 id="formTitle">Welcome 👋</h2>
+      <p id="formSubtitle">Choose how you want to continue</p>
+
+      <div class="toggle">
+        <button type="button" id="newUserBtn" class="active">New User</button>
+        <button type="button" id="existingUserBtn">Existing User</button>
+      </div>
+
+      <form id="loginForm" >
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter your username" required>
+          <div class="fieldError" id="usernameError"></div>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+          <div class="fieldError" id="passwordError"></div>
+        </div>
+
+        <div class="formError" id="formError"></div>
+
+        <div class="btnRow">
+          <button type="submit" id="loginBtn">Create Account & Continue</button>
+          <span id="btnWarn" class="warnIcon hidden" aria-hidden="true">!</span>
+        </div>
+      </form>
+
+      <p class="note">
+        New users: your account will be saved. Existing users: we will check your data in the system.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

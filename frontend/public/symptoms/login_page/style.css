@@ -1,0 +1,153 @@
+body{
+  font-family: Arial, sans-serif;
+  background:#f5f6fa;
+  margin:0;
+}
+
+.container{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+
+.card{
+  width: min(420px, 100%);
+  background:#fff;
+  border-radius:18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  padding:28px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+h2{
+  margin:0 0 6px;
+  color:#111;
+}
+
+p{
+  margin:0 0 18px;
+  color:#555;
+}
+
+.toggle{
+  display:flex;
+  gap:10px;
+  margin: 10px 0 18px;
+}
+
+.toggle button{
+  flex:1;
+  padding:10px 14px;
+  border-radius:999px;
+  border:1px solid rgba(0,0,0,0.14);
+  background: rgba(0,0,0,0.04);
+  color:#111;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.toggle button.active{
+  background:#111;
+  border-color:#111;
+  color:#fff;
+}
+
+.toggle button:hover{
+  opacity:0.92;
+}
+
+.input-group{
+  text-align:left;
+  margin-bottom:14px;
+}
+
+label{
+  display:block;
+  color:#111;
+  font-size:14px;
+  margin-bottom:6px;
+  font-weight:600;
+}
+
+input{
+  width:100%;
+  padding:12px 14px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  outline:none;
+  box-sizing:border-box;
+}
+
+input:focus{
+  border-color: rgba(0,0,0,0.35);
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.06);
+}
+
+.fieldError{
+  margin-top:6px;
+  font-size: 0.85rem;
+  color:#b71c1c;
+  display:none;
+}
+
+.formError{
+  margin: 6px 0 12px;
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid rgba(211,47,47,0.30);
+  background: rgba(211,47,47,0.08);
+  color:#b71c1c;
+  font-size: 0.92rem;
+  display:none;
+}
+
+button#loginBtn{
+  width:100%;
+  padding:12px 16px;
+  border-radius:12px;
+  border:none;
+  cursor:pointer;
+  background:#111;
+  color:#fff;
+  font-size: 1rem;
+}
+
+button#loginBtn:hover{ opacity:0.92; }
+
+.btnRow{
+  position: relative;
+  width: 100%;
+}
+
+.warnIcon{
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 14px;
+  background: rgba(211,47,47,0.14);
+  border: 1.5px solid rgba(211,47,47,0.55);
+  color: #b71c1c;
+}
+
+.note{
+  margin-top: 14px;
+  font-size: 13px;
+  color:#666;
+}
+
+.hidden{ display:none !important; }
+
+@keyframes fadeIn{
+  from{ opacity:0; transform: translateY(6px); }
+  to{ opacity:1; transform: translateY(0px); }
+}
